@@ -2,7 +2,7 @@
 
 Building software and learning new technologies to solve practical problems. Currently exploring AI integration and enterprise application development.
 
-## Tech Stack
+## Core Tech Stack
 
 **Languages**
 
