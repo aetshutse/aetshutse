@@ -2,7 +2,7 @@
 
 Building software and learning new technologies to solve practical problems. Currently exploring AI integration and enterprise application development.
 
-## Core Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -34,13 +34,21 @@ Building software and learning new technologies to solve practical problems. Cur
   </tr>
 </table>
 
-**Frameworks & Libraries**
+**Frameworks, Libraries & Runtimes**
 
 <table>
   <tr>
     <td align="center" width="72">
       <img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React" /><br />
       <sub><b>React</b></sub>
+    </td>
+    <td align="center" width="72">
+      <img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="Node.js" /><br />
+      <sub><b>Node.js</b></sub>
+    </td>
+    <td align="center" width="72">
+      <img src="https://skillicons.dev/icons?i=express" width="44" height="44" alt="Express" /><br />
+      <sub><b>Express</b></sub>
     </td>
   </tr>
 </table>
@@ -55,7 +63,3 @@ Building software and learning new technologies to solve practical problems. Cur
     </td>
   </tr>
 </table>
-
-## Contact
-
-[aetshutse@gmail.com](mailto:aetshutse@gmail.com)
