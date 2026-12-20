@@ -1,28 +1,24 @@
-# Computer Engineering Student
-
-Building software and learning new technologies to solve practical problems. Currently exploring AI integration and enterprise application development.
-
 ## Tech Stack
 
 **Frontend**
 <p>
-  <img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML" title="HTML" />
-  <img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS" title="CSS" />
-  <img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" title="JavaScript" />
-  <img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" title="TypeScript" />
-  <img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React" title="React" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
 </p>
 
 **Backend**
 <p>
-  <img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" title="Java" />
-  <img src="https://skillicons.dev/icons?i=spring" width="44" height="44" alt="Spring" title="Spring" />
-  <img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="Node.js" title="Node.js" />
-  <img src="https://skillicons.dev/icons?i=express" width="44" height="44" alt="Express" title="Express" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
 </p>
 
 **Databases**
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" width="44" height="44" alt="MySQL" title="MySQL" />
-  <img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
