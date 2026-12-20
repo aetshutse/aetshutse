@@ -1,3 +1,7 @@
+## Computer Engineering Student
+
+Building full-stack web apps and learning new technologies. I am currently exploring enterprise application development and AI integration.
+
 ## Tech Stack
 
 **Frontend**
