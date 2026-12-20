@@ -40,8 +40,8 @@ Building software and learning new technologies to solve practical problems. Cur
       <sub><b>Java</b></sub>
     </td>
     <td align="center" width="72">
-      <img src="https://skillicons.dev/icons?i=spring" width="44" height="44" alt="Spring Boot" /><br />
-      <sub><b>Spring Boot</b></sub>
+      <img src="https://skillicons.dev/icons?i=spring" width="44" height="44" alt="Spring" /><br />
+      <sub><b>Spring</b></sub>
     </td>
     <td align="center" width="72">
       <img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="Node.js" /><br />
